@@ -27,7 +27,13 @@ strong{display:grid;place-content:center;color:#62f3d9}
 #leave{background:none;color:#bdbfd9;font-size:.85em;height:2em}
 output{color:#ff98a6;position:absolute;bottom:2%;font-size:.79em}
 footer{text-align:center;padding:1.1em 0;font-size:clamp(10px,1vw,14px)}
-#touch{display:none}
+#touch{display:none;pointer-events:none}
+#stick,#dash{pointer-events:auto;touch-action:none}
+@media(pointer:coarse) and (orientation:landscape){
+body.play main{width:min(76vw,164vh)}
+body.play #touch{inset:auto -15% 14%}
+body.play #stick,body.play #dash{width:11vw}
+}
 @media(pointer:coarse){
 footer{font-size:0}footer:before{content:"Drag to move  ·  Dash through threats  ·  ◆ Refills dash";font-size:12px}
 #touch{display:flex;justify-content:space-between;align-items:center;touch-action:none;position:absolute;inset:auto 2% 4%}

@@ -3,7 +3,6 @@ let ws,state,me,room,level,grid,player,frame=0,prev,received,playing=false
 const msg=t=>$('output').textContent=t
 $('#name').value=localStorage.royaleName||''
 $('#code').value=new URLSearchParams(location.search).get('room')||''
-if($('#code').value)$('#create').after($('#home .line'))
 if($('#code').value)$('#home').append($('#create'))
 poster()
 function connect(type){
@@ -44,6 +43,7 @@ function connect(type){
  }
 }
 function stop(){
+ $('#stick i').style.transform=''
  playing=false;keys.clear();joy=[0,0];document.body.classList.remove('play')
  $('section').hidden=false;$('#touch').hidden=true;poster()
 }
@@ -157,6 +157,7 @@ function draw(time){
   label(maps[level].toUpperCase(),600,276,gold,31)
   label(Math.ceil(-tick/30),600,395,'white',105)
   label('Stay inside the border. Dash through the hunter and echoes.',600,460,mint,23)
+  label('The red crosshair predicts your next move when targeted.',600,499,'#ff98af',19)
  }else if(!player.alive||player.heat>3){
   label(!player.alive?'OUT / '+player.reason.toUpperCase()+'   •   SPECTATING':'GET INSIDE THE BORDER',600,638,'#fff',22)
  }
