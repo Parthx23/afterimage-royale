@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Afterimage • Escape Royale</title><link rel="stylesheet" href="style.css"></head>
+<body><main><canvas width="1200" height="675"></canvas>
+<section>
+<header><i></i> AFTERIMAGE <span>/ &nbsp; PRIVATE MATCH</span></header>
+<h1>ESCAPE<br><em>ROYALE</em></h1>
+<div id="home">
+<p>2–4 ninjas. One survivor. The hunter learns your moves. Fallen rivals return as lethal echoes.</p>
+<label for="name">YOUR CALLSIGN</label>
+<input id="name" maxlength="12" placeholder="Enter name" autocomplete="nickname">
+<button id="create">Create private room <b>↗</b></button>
+<div class="line"><input id="code" maxlength="8" placeholder="ROOM CODE" aria-label="Room code"><button id="join">Join room →</button></div>
+</div>
+<div id="room" hidden>
+<div class="line"><strong id="pin"></strong><button id="copy">Copy invite link</button></div>
+<div id="players"></div>
+<button id="start"></button>
+<button id="leave">← Leave room</button></div>
+<output aria-live="polite"></output>
+</section>
+<div id="touch" hidden><div id="stick"><i></i></div><button id="dash">DASH</button></div>
+</main>
+<footer>WASD / ARROWS &nbsp; Move &nbsp; · &nbsp; SPACE &nbsp; Dash through threats &nbsp; · &nbsp; ◆ &nbsp; Refresh dash</footer>
+<script src="art.js"></script><script src="maps.js"></script><script src="world.js"></script><script src="actors.js"></script><script src="client.js"></script></body></html>

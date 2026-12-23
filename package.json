@@ -1,0 +1,8 @@
+{
+  "name":"afterimage-escape-royale",
+  "private":true,
+  "version":"1.0.0",
+  "engines":{"node":">=22"},
+  "scripts":{"start":"node server.js","test":"node --test game.test.js"},
+  "dependencies":{"ws":"^8.18.3"}
+}
